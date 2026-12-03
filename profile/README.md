@@ -21,7 +21,7 @@ Welcome to the GitHub home of the **CSML Lab** at Rensselaer Polytechnic Institu
     - [On the lifting and reconstruction of nonlinear systems with multiple invariant sets](https://link.springer.com/article/10.1007/s11071-024-09581-0)
     - [PyKoopman: A Python Package for Data-Driven Approximation of the Koopman Operator](https://joss.theoj.org/papers/10.21105/joss.05881)
   - **Phase V (2025)** `Noise-Robust Koopman and Control`
-    - [Learning Noise-Robust Stable Koopman Operator for Control With Hankel DMD](https://arxiv.org/abs/2408.06607), *IEEE Transactions on Control Systems Technology*
+    - [Learning Noise-Robust Stable Koopman Operator for Control With Hankel DMD](https://arxiv.org/abs/2408.06607)
 
 - **Scientific Machine Learning for Modeling & Computation**
 
@@ -34,20 +34,20 @@ Welcome to the GitHub home of the **CSML Lab** at Rensselaer Polytechnic Institu
   - **Phase III (2024)** `Plasma Equilibria`
     - [Grad–Shafranov equilibria via data-free physics informed neural networks](https://arxiv.org/abs/2311.13491)
   - **Phase IV (2025–2026)** `Neural Operators for Nuclear Systems`
-    - [Surrogate modeling of heat transfer under flow fluctuation conditions using Fourier Basis-Deep Operator Network with uncertainty quantification](https://www.sciencedirect.com/science/article/pii/S0149197025002938), *Progress in Nuclear Energy*, 2025
-    - [Characterization of DeepONet Performance for Neutron Transport Modeling](https://doi.org/10.1080/00295639.2025.2586955), *Nuclear Science and Engineering*, 2026
-    - [Surrogate Modeling for Neutron Transport: A Neural Operator Approach](https://doi.org/10.1080/00295639.2026.2660591), *Nuclear Science and Engineering*, 2026
+    - [Surrogate modeling of heat transfer under flow fluctuation conditions using Fourier Basis-Deep Operator Network with uncertainty quantification](https://www.sciencedirect.com/science/article/pii/S0149197025002938)
+    - [Characterization of DeepONet Performance for Neutron Transport Modeling](https://doi.org/10.1080/00295639.2025.2586955)
+    - [Surrogate Modeling for Neutron Transport: A Neural Operator Approach](https://doi.org/10.1080/00295639.2026.2660591)
   - **Phase V (2025–2026)** `PDE Datasets + Generalization + Solver Acceleration`
-    - [UniFoil: A Universal Dataset of Airfoils in Transitional and Turbulent Regimes for Subsonic and Transonic Flows](https://openreview.net/forum?id=eQYToljdNs), *NeurIPS*, 2025
-    - [MD-PNOP: Equation-Recast Neural Operators for Minimal-Data Extrapolation and PDE Solver Acceleration](https://www.sciencedirect.com/science/article/pii/S0021999126001944), *Journal of Computational Physics*, 2026
-    - [How Does Distribution Shift Shape Pretraining Gains in Neural PDE Surrogates?](https://www.shaowupan.com/resources/papers/2026_neurips_rps_distribution_shift_pde.pdf), *NeurIPS Workshop on Representations for the Physical Sciences*, 2026
+    - [UniFoil: A Universal Dataset of Airfoils in Transitional and Turbulent Regimes for Subsonic and Transonic Flows](https://openreview.net/forum?id=eQYToljdNs)
+    - [MD-PNOP: Equation-Recast Neural Operators for Minimal-Data Extrapolation and PDE Solver Acceleration](https://www.sciencedirect.com/science/article/pii/S0021999126001944)
+    - [How Does Distribution Shift Shape Pretraining Gains in Neural PDE Surrogates?](https://www.shaowupan.com/resources/papers/2026_neurips_rps_distribution_shift_pde.pdf)
 
 - **Representation Learning & Model Reduction**
 
   - **Phase I (2023)** `Mesh-Agnostic Neural Implicit Representations`
-    - [Neural Implicit Flow: a mesh-agnostic dimensionality reduction paradigm of spatio-temporal data](https://arxiv.org/abs/2204.03216), *Journal of Machine Learning Research*
+    - [Neural Implicit Flow: a mesh-agnostic dimensionality reduction paradigm of spatio-temporal data](https://arxiv.org/abs/2204.03216)
   - **Phase II (2025)** `Nonlinear Reduced-Order Models`
-    - [Beyond the Kolmogorov Barrier: A Learnable Weighted Hybrid Autoencoder for Model Order Reduction](https://arxiv.org/abs/2410.18148), *Proceedings of the Royal Society A*
+    - [Beyond the Kolmogorov Barrier: A Learnable Weighted Hybrid Autoencoder for Model Order Reduction](https://arxiv.org/abs/2410.18148)
 
 - **Flow Physics & Modeling**
 
@@ -66,16 +66,16 @@ Welcome to the GitHub home of the **CSML Lab** at Rensselaer Polytechnic Institu
 - **Agentic AI for Computational Science**
 
   - **Phase I (2025–2026)** `Agents and Benchmarks for CFD`
-    - [Foam-Agent: A Large Language Model-Based Multi-Agent Framework for Automating Computational Fluid Dynamics Workflows](https://www.sciencedirect.com/science/article/pii/S004578252600544X), *Computer Methods in Applied Mechanics and Engineering*, 2026. Earlier version at the *NeurIPS ML4PS Workshop*, 2025.
-    - [FoamGPT: Fine-Tuning Large Language Model for Agentic Automation of CFD Simulations with OpenFOAM](https://ml4physicalsciences.github.io/2025/files/NeurIPS_ML4PS_2025_271.pdf), *NeurIPS ML4PS Workshop*, 2025
-    - [CFDLLMBench: A Benchmark Suite for Evaluating Large Language Models in Computational Fluid Dynamics](https://data.mlr.press/assets/pdf/v03-13.pdf), *Journal of Data-centric Machine Learning Research*, 2026
+    - [Foam-Agent: A Large Language Model-Based Multi-Agent Framework for Automating Computational Fluid Dynamics Workflows](https://www.sciencedirect.com/science/article/pii/S004578252600544X)
+    - [FoamGPT: Fine-Tuning Large Language Model for Agentic Automation of CFD Simulations with OpenFOAM](https://ml4physicalsciences.github.io/2025/files/NeurIPS_ML4PS_2025_271.pdf)
+    - [CFDLLMBench: A Benchmark Suite for Evaluating Large Language Models in Computational Fluid Dynamics](https://data.mlr.press/assets/pdf/v03-13.pdf)
   - **Phase II (2025–2026)** `Scientific Tools + Agent Infrastructure`
-    - [Code2MCP: Transforming Code Repositories into MCP Services](https://doi.org/10.1145/3770855.3817862), *KDD*, 2026. Earlier version at the *NeurIPS SEA Workshop*, 2025.
-    - [Building MCP-Native Hierarchical AI Scientist Ecosystems: A Perspective on Scaling Multi-Agent Scientific Discovery](https://doi.org/10.3389/frai.2026.1820375), *Frontiers in Artificial Intelligence*, 2026
+    - [Code2MCP: Transforming Code Repositories into MCP Services](https://doi.org/10.1145/3770855.3817862)
+    - [Building MCP-Native Hierarchical AI Scientist Ecosystems: A Perspective on Scaling Multi-Agent Scientific Discovery](https://doi.org/10.3389/frai.2026.1820375)
   - **Phase III (2026)** `Adaptive Workflows + Human–Agent Teams`
-    - [FlowEvo: Self-Evolving Agents through the Co-Evolution of Workflows and Executable Skills](https://www.shaowupan.com/resources/papers/2026_colm_flowevo.pdf), *COLM*
-    - [From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents](https://doi.org/10.18653/2026.findings-emnlp.1393), *Findings of EMNLP*
-    - [Position: AI Agents in Scientific Teams Should Be Studied as Human-Agent Systems](https://www.shaowupan.com/resources/papers/2026_colm_lm4sci_human_agent_systems.pdf), *COLM Workshop on Language Models for Scientific Discovery*
+    - [FlowEvo: Self-Evolving Agents through the Co-Evolution of Workflows and Executable Skills](https://www.shaowupan.com/resources/papers/2026_colm_flowevo.pdf)
+    - [From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents](https://doi.org/10.18653/2026.findings-emnlp.1393)
+    - [Position: AI Agents in Scientific Teams Should Be Studied as Human-Agent Systems](https://www.shaowupan.com/resources/papers/2026_colm_lm4sci_human_agent_systems.pdf)
 
 ### 🛠 Tech Stack & Tools
 
@@ -89,15 +89,15 @@ Welcome to the GitHub home of the **CSML Lab** at Rensselaer Polytechnic Institu
 
 ### 🌟 Featured Repositories
 
-| Project | Description | Publication |
-| :--- | :--- | :--- |
-| [**PyKoopman**](https://github.com/dynamicslab/pykoopman) | Python package for data-driven approximation of the Koopman operator. | JOSS 2024 |
-| [**Foam-Agent**](https://github.com/csml-rpi/Foam-Agent) | Multi-agent framework for OpenFOAM case setup, execution, and runtime error recovery. | CMAME 2026 |
-| [**NIF**](https://github.com/pswpswpsw/nif) | Neural Implicit Flow for mesh-agnostic reduced-order modeling. | JMLR 2023 |
-| [**CFDLLMBench**](https://github.com/NLR-Theseus/cfdllmbench) | Benchmarks for CFD knowledge, code generation, and OpenFOAM tasks. | JDMLR 2026 |
-| [**FoamGPT**](https://github.com/csml-rpi/FoamGPT) | Language model fine-tuned for OpenFOAM case setup. | NeurIPS ML4PS Workshop 2025 |
-| [**UniFoil**](https://github.com/rohitroxkp7/UniFoil) | Airfoil simulations spanning transitional and turbulent flow at subsonic and transonic speeds. | NeurIPS 2025 |
-| [**AI-CFD-Scientist**](https://github.com/csml-rpi/AI-CFD-Scientist) | Agent-assisted CFD research workflows for study design, simulation, and analysis. | Preprint |
+| Project | Description |
+| :--- | :--- |
+| [**PyKoopman**](https://github.com/dynamicslab/pykoopman) | Python package for data-driven approximation of the Koopman operator. |
+| [**Foam-Agent**](https://github.com/csml-rpi/Foam-Agent) | Multi-agent framework for OpenFOAM case setup, execution, and runtime error recovery. |
+| [**NIF**](https://github.com/pswpswpsw/nif) | Neural Implicit Flow for mesh-agnostic reduced-order modeling. |
+| [**CFDLLMBench**](https://github.com/NLR-Theseus/cfdllmbench) | Benchmarks for CFD knowledge, code generation, and OpenFOAM tasks. |
+| [**FoamGPT**](https://github.com/csml-rpi/FoamGPT) | Language model fine-tuned for OpenFOAM case setup. |
+| [**UniFoil**](https://github.com/rohitroxkp7/UniFoil) | Airfoil simulations spanning transitional and turbulent flow at subsonic and transonic speeds. |
+| [**AI-CFD-Scientist**](https://github.com/csml-rpi/AI-CFD-Scientist) | Agent-assisted CFD research workflows for study design, simulation, and analysis. |
 
 ---
 
